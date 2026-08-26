@@ -1,43 +1,37 @@
-<h1 align="center">Olá, eu sou o Marcos Rangel 👋</h1>
+### Olá, eu sou o Marcos 👋
 
-<p align="center">
-  💻 Estudante de Análise e Desenvolvimento de Sistemas <br>
-  🚀 Desenvolvedor Backend em formação <br>
-  🎯 Apaixonado por tecnologia e aprendizado contínuo
-</p>
+💻 Software Engineer | Full Stack & Data Integration<br>
+☁️ Experiência com Cloud (AWS, Oracle Cloud) e automação de processos<br>
+🌱 Sempre aprendendo e explorando novas tecnologias<br>
 
 ---
 
-## 🧠 Sobre Mim
+### 🧠 Sobre Mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, apaixonado por resolver problemas e aprender novas tecnologias.  
-Tenho um interesse especial por desenvolvimento web e atualmente estou focando no aperfeiçoamento das minhas habilidades tanto em **backend** quanto em **frontend**.
+Software Engineer com experiência em sistemas orientados a dados, APIs backend, integrações e automação de processos. Atuo em todas as camadas — do frontend ao backend — com foco especial em dados e escalabilidade.
 
----
-
-## 🛠️ Tecnologias e Ferramentas
-
-| 💻 Backend | 🎨 Frontend | 🛢️ Banco de Dados | ⚙️ Frameworks |
-|-----------|-------------|-------------------|----------------|
-| Java, Python, JavaScript | HTML, CSS, React | MySQL, PostgreSQL | Node.js, Spring Boot |
+Também tenho experiência em uma plataforma de games, onde construo serviços com Node.js, Express.js e MongoDB para uma plataforma de games e mais de 2 anos como Analista de QA testando projetos em Unreal Engine.
 
 ---
 
-## 📈 GitHub Stats
+### 🛠️ Tecnologias e Ferramentas
 
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=RangelMRK&show_icons=true&theme=github_dark&hide=contribs,prs"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RangelMRK&layout=compact&theme=github_dark"/>
-</p>
-
----
-
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rangelmrk/)
+| Backend | Frontend | Dados | Cloud & DevOps |
+|---|---|---|---|
+| Python, C#, Java, Node.js, ASP.NET | React.js, AngularJS | SQL, PostgreSQL, MySQL, MongoDB, Cassandra | AWS, Oracle Cloud, Docker, CI/CD |
 
 ---
 
-<p align="center">
-  Obrigado por visitar meu perfil! ☕ Vamos nos conectar!
-</p>
+### 📜 Certificações
+
+- AWS Certified Cloud Practitioner
+- Oracle Cloud Infrastructure 2025 Certified Foundations Associate
+- Google AI Fundamentals
+- ⌛ Solutions Architect Associate (Em Breve)
+
+
+---
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rangelmrk)
