@@ -10,7 +10,7 @@
 
 Software Engineer com experiência em sistemas orientados a dados, APIs backend, integrações e automação de processos. Atuo em todas as camadas — do frontend ao backend — com foco especial em dados e escalabilidade.
 
-Também tenho experiência em uma plataforma de games, onde construo serviços com Node.js, Express.js e MongoDB para uma plataforma de games e mais de 2 anos como Analista de QA testando projetos em Unreal Engine.
+Também tenho experiência em uma plataforma de TTRPG, onde construo serviços com Node.js, Express.js e MongoDB e mais de 2 anos como Analista de QA testando projetos em Unreal Engine.
 
 ---
 
