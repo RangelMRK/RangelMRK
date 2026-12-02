@@ -27,7 +27,7 @@ Também tenho experiência em uma plataforma de TTRPG, onde construo serviços c
 - AWS Certified Cloud Practitioner
 - Oracle Cloud Infrastructure 2025 Certified Foundations Associate
 - Google AI Fundamentals
-- ⌛ Solutions Architect Associate (Em Breve)
+- Solutions Architect Associate
 
 
 ---
